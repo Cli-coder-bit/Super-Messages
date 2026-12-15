@@ -1,0 +1,10 @@
+{
+  "name": "Zangi Private Messenger (All Compatible)",
+  "short_name": "Zangi Messenger",
+  "description": "Interfaccia dimostrativa di messaggistica per desktop e smartphone.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0c1423",
+  "theme_color": "#111a2b",
+  "icons": []
+}

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111a2b">
+  <meta name="description" content="Zangi Private Messenger — interfaccia dimostrativa multipiattaforma.">
+  <title>Zangi Private Messenger</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="rail">
+      <div class="brand-mark" aria-label="Zangi">z</div>
+      <button class="rail-btn active" data-view="chats" title="Chat" aria-label="Chat">▤</button>
+      <button class="rail-btn" data-view="contacts" title="Contatti" aria-label="Contatti">♙</button>
+      <button class="rail-btn" data-view="calls" title="Chiamate" aria-label="Chiamate">◖</button>
+      <div class="rail-spacer"></div>
+      <button class="rail-btn" data-view="settings" title="Impostazioni" aria-label="Impostazioni">⚙</button>
+      <button class="avatar tiny" id="railProfile" title="Profilo">PA</button>
+    </aside>
+
+    <section class="list-panel">
+      <header class="panel-header">
+        <div>
+          <div class="eyebrow">PRIVATE MESSENGER</div>
+          <h1 id="panelTitle">Messaggi</h1>
+        </div>
+        <button class="icon-btn" id="newChatBtn" aria-label="Nuova chat" title="Nuova chat">＋</button>
+      </header>
+      <label class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Cerca conversazioni"></label>
+      <div class="filter-row">
+        <button class="filter-chip selected" data-filter="all">Tutti</button>
+        <button class="filter-chip" data-filter="unread">Non letti</button>
+      </div>
+      <div id="listContent" class="list-content"></div>
+      <div class="account-strip">
+        <div class="avatar">PA</div>
+        <div class="account-copy"><strong>Il tuo profilo</strong><small>ID: ZG-7K2P9</small></div>
+        <span class="online-dot"></span>
+      </div>
+    </section>
+
+    <main class="conversation-panel" id="mainPanel">
+      <header class="chat-header">
+        <div class="chat-person">
+          <div class="avatar" id="activeAvatar">EL</div>
+          <div><strong id="activeName">Elena</strong><small><span class="online-dot"></span> <span id="activeStatus">online</span></small></div>
+        </div>
+        <div class="header-actions">
+          <button class="icon-btn" id="audioCall" title="Chiamata audio" aria-label="Chiamata audio">☎</button>
+          <button class="icon-btn" id="videoCall" title="Videochiamata" aria-label="Videochiamata">▣</button>
+          <button class="icon-btn" id="detailsBtn" title="Dettagli chat" aria-label="Dettagli chat">⋯</button>
+        </div>
+      </header>
+      <div class="encryption-note">▣ <span>Le conversazioni demo sono locali. La crittografia non è ancora attiva.</span></div>
+      <section class="messages" id="messages" aria-live="polite"></section>
+      <form class="composer" id="messageForm">
+        <button type="button" class="icon-btn attach-btn" id="attachBtn" title="Allega file" aria-label="Allega file">＋</button>
+        <input id="messageInput" autocomplete="off" placeholder="Scrivi un messaggio..." aria-label="Scrivi un messaggio">
+        <button type="button" class="icon-btn emoji-btn" id="emojiBtn" title="Inserisci emoji">☺</button>
+        <button class="send-btn" type="submit" aria-label="Invia messaggio">➤</button>
+      </form>
+    </main>
+    <aside class="details-panel" id="detailsPanel">
+      <div class="details-top"><span>Dettagli</span><button class="icon-btn" id="closeDetails" aria-label="Chiudi dettagli">×</button></div>
+      <div class="details-person"><div class="avatar large" id="detailAvatar">EL</div><h2 id="detailName">Elena</h2><span class="muted">Contatto demo</span></div>
+      <div class="detail-row"><span>ID Zangi</span><strong>ZG-ELENA-01</strong></div>
+      <div class="detail-row"><span>Media condivisi</span><strong>0</strong></div>
+      <p class="demo-warning">Questa è una demo d'interfaccia. Account, sincronizzazione e chiamate saranno collegati nelle prossime fasi.</p>
+    </aside>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
