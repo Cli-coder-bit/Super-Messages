@@ -1,6 +1,6 @@
-# Zangi Private Messenger (All Compatible)
+# Super Messages
 
-Prototipo frontend indipendente, ispirato alla struttura generale delle app di messaggistica moderne. Non è un'app ufficiale Zangi e non usa codice o risorse proprietarie di Zangi.
+Prototipo frontend indipendente, ispirato alla struttura generale delle app di messaggistica moderne.
 
 ## Avvio
 Apri `index.html` in un browser oppure pubblica la cartella su GitHub Pages.
